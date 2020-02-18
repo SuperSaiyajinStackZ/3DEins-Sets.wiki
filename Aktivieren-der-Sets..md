@@ -2,7 +2,7 @@
 
 ## Vorbereitung
 
-1.) Lade dir ein Set herunter und extrahiere alle 3 Dateien `Cards.t3x`, `Chars.t3x` und `Set.json` nach `sdmc:/3ds/3DEins/sets/<Set Name>/`. (<Set Name> ist ein Ordner mit dem selben namen des Sets.)
+1.) Lade dir ein Set herunter und extrahiere alle 3 Dateien `Cards.t3x`, `Chars.t3x` und `Set.json` nach `sdmc:/3ds/3DEins/sets/<Set Name>/`. (`Set Name` ist ein Ordner mit dem selben namen des Sets.)
 
 ## Aktivierung
 
